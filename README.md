@@ -13,3 +13,11 @@ MariaDB 10.11
 Redis 7.0
 ```
 
+php optimze  
+```
+Enable function: exec
+Install plugin: fileinfo, opcache, redis, gmp, yaml
+```
+
+
+
