@@ -5,6 +5,8 @@ Please have a reference with below article to have basic application installed f
 `https://github.com/stardock/sspanelfrontend/tree/master`  
 sspanel repo:  
 `https://github.com/Anankke/SSPanel-UIM`  
+sspanel guide:  
+`https://docs.sspanel.io/docs/installation/manual-install`  
 Current required application:  
 ```
 nginx 1.22
